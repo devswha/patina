@@ -1,5 +1,7 @@
 # Web Playground
 
+> **Shut down.** The hosted service at `patina.vibetip.help` is no longer available. This page is kept as a record.
+
 The hosted playground is the lowest-friction way to try patina before installing anything:
 
 ```text

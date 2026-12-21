@@ -23,9 +23,7 @@
   <a href="CHANGELOG.md"><img alt="Version" src="https://img.shields.io/badge/version-9.1.0-blue"></a>
 </p>
 
-<p align="center">
-  <a href="https://patina.vibetip.help/?lang=en&amp;utm_source=github&amp;utm_campaign=multilingual-20260907"><b>Try it in the browser — no install</b></a>
-</p>
+> **This project is retired.** The browser playground and the hosted API (Pro) are shut down, and no new versions are planned. The CLI and the agent skill do not use that server, so they keep working with your own model access. The code stays available under the MIT license.
 
 **An illustrative email edit**
 
@@ -44,16 +42,12 @@ patina is a deterministic, pattern-based humanizer for Korean, English, Chinese,
 - **Auditable, not a black box** — 189 named patterns drive every edit; `--diff` shows exactly what changed and why.
 - **Meaning verified on the web** — web gates each rewrite with MPS/fidelity floors, rejecting drift; CLI `--verify` and `/patina --strict` add checks.
 - **Three independent axes** — Document Type owns genre, Persona owns voice, Register owns delivery. Omit any axis to preserve the source.
-- **Every surface** — agent skill (Claude Code · Codex · Cursor · OpenCode), Node CLI, and a [browser playground](https://patina.vibetip.help/?lang=en&utm_source=github&utm_campaign=multilingual-20260907).
+- **Every surface** — agent skill (Claude Code · Codex · Cursor · OpenCode) and Node CLI.
 - **Honest about limits** — scores are editing signals, not authorship proof; our own [pre-registered study](docs/research/2026-rewrite-efficacy-study1.md) publishes where rewriting fails alongside where it works.
 
 ## Quick Start
 
 **Version: 9.1.0.** npm publication is a separate, explicitly authorized step. See [release channels](docs/integrations/release.md).
-
-**Browser — nothing to install.** Open **[patina.vibetip.help](https://patina.vibetip.help/?lang=en&utm_source=github&utm_campaign=multilingual-20260907)** and paste text. Rewrites run server-side with the MPS/fidelity gates; API mode forwards your own key per request (never stored or logged).
-
-[Hosted API (Pro)](docs/HTTP-API.md)
 
 **Agent skill — paste this into Claude Code, Codex CLI, Cursor, or any agent:**
 ```text

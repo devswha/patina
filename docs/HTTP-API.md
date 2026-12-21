@@ -1,5 +1,7 @@
 # Hosted API (Pro)
 
+> **Shut down.** The hosted service at `patina.vibetip.help` is no longer available. This page is kept as a record.
+
 `POST https://patina.vibetip.help/api/rewrite` exposes the hosted rewrite service to both the same-origin playground and cross-origin API clients. Cross-origin requests may use `Content-Type` and `Authorization`; responses send `Access-Control-Allow-Origin: *`. Do not use credentialed CORS requests.
 
 ## Tiers and authentication
